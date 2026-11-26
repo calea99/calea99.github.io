@@ -7,6 +7,7 @@
 - [Home](https://carolynwilborn.com/): Overview and contact information
 - [About](https://carolynwilborn.com/about/): Career story, current work with AI search and tool-building, and what she's looking for next
 - [Writing](https://carolynwilborn.com/writing/): Selected published articles on AI search, semantic search, measurement, and replatforming
+- [Lab](https://carolynwilborn.com/lab/): Experiments in SEO and AI search run on this site, including an AI visibility baseline for her own name
 
 ## Contact
 
