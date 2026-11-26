@@ -343,6 +343,54 @@ h2 {
   font-weight: 500;
 }
 
+/* Night sky gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery .feature {
+  grid-column: 1 / -1;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  background: #0b0d0c;
+}
+
+.gallery figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.gallery figcaption strong {
+  font-family: var(--font-head);
+  font-weight: 600;
+}
+
+.figmeta {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Margin notes: career timeline */
 .aside-title {
   font-family: var(--font-mono);
