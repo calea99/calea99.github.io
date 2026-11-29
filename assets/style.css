@@ -407,6 +407,22 @@ h2 {
   }
 }
 
+/* Night sky: adopted pixel */
+.pixel {
+  margin-top: 3.5rem;
+}
+
+.pixel figure {
+  margin: 1.25rem 0 0;
+  max-width: 520px;
+}
+
+.pixel img {
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
 /* Margin notes: career timeline */
 .aside-title {
   font-family: var(--font-mono);
