@@ -423,6 +423,28 @@ h2 {
   border-radius: 6px;
 }
 
+/* Facts page */
+.facts {
+  margin: 0;
+}
+
+.facts dt {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 1.5rem;
+}
+
+.facts dt:first-child {
+  margin-top: 0;
+}
+
+.facts dd {
+  margin: 0.3rem 0 0;
+}
+
 /* Margin notes: career timeline */
 .aside-title {
   font-family: var(--font-mono);
