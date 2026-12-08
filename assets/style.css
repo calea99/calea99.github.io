@@ -6,14 +6,14 @@
   --text: #18181b;
   --muted: #64748b;
   --border: #e4e4e7;
-  --accent: #013220;
-  --accent-soft: #e8f1ec;
+  --accent: #28262e;
+  --accent-soft: #eeedf1;
   --link: #1a7f4b;
-  --link-hover: #013220;
+  --link-hover: #28262e;
 
-  --header-bg: #013220;
+  --header-bg: #28262e;
   --header-text: #f4f8f5;
-  --header-muted: #b5ccbf;
+  --header-muted: #c3c1cb;
   --header-accent: #7fd1a3;
 
   --font-head: "Hanken Grotesk", system-ui, sans-serif;
